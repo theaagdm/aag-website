@@ -1,43 +1,45 @@
 # AAG Digital Marketing
 
-> AAG Digital Marketing is a social media, content production, and paid advertising agency based in Mahwah, New Jersey, serving North Jersey and New York City (based in Bergen County). Founded in 2021.
+> AAG Digital Marketing LLC is a social media, video production, and paid advertising agency based in Mahwah, New Jersey (Bergen County). It serves businesses across North Jersey and New York City. Founded in 2021.
 
 ## What we do
 
-- Content creation and video production: short-form video (Reels, TikTok, Shorts), brand photography, on-location filming with professional equipment
-- Social media management: platform strategy, content calendars, publishing, community management, monthly growth reporting
-- Paid advertising and lead generation: Google Ads and Meta Ads management, retargeting, landing pages, lead tracking
+- Video production and content creation: short-form video (Reels, TikTok, Shorts), brand videos, event coverage, brand photography, on-location filming
+- Social media management: platform strategy, content calendars, filming, editing, publishing, community management, monthly reporting
+- Paid advertising and lead generation: Google Ads and Meta (Facebook and Instagram) Ads, retargeting, landing pages, call and form tracking
+- Local SEO and Google Business Profile management
+
+## Service pages
+
+- [Digital marketing agency, North Jersey and NYC](https://www.aagdm.com/digital-marketing-agency-north-jersey): overview of everything AAG does for local businesses, from video and social to Google and Meta ads and local SEO.
+- [Social media management, North Jersey and NYC](https://www.aagdm.com/social-media-management-north-jersey): planning, filming, editing, and posting on Instagram, Facebook, TikTok, YouTube, and LinkedIn.
+- [Video production, NJ](https://www.aagdm.com/video-production-nj): brand videos, short-form social video, event coverage, and ad creative, shot and edited in-house.
+- [Google and Meta ads management, North Jersey and NYC](https://www.aagdm.com/google-meta-ads-north-jersey): Google Ads and Facebook and Instagram ads tracked to calls, forms, and booked jobs.
+- [Dental marketing, NJ](https://www.aagdm.com/dental-marketing-nj): meet-the-doctor video, social media, Google Business Profile, and ads that bring in new patients.
+- [Contractor marketing, NJ](https://www.aagdm.com/contractor-marketing-nj): job site video, Google Business Profile, and ads that bring in estimate requests.
+- [Restaurant marketing, NJ](https://www.aagdm.com/restaurant-marketing-nj): food video, social media, Google Business Profile, and local ads that fill tables.
+- [Real estate photography and video, NJ](https://www.aagdm.com/real-estate-photography-video-nj): listing photos, walkthrough videos, and social content for agents, brokerages, and developers.
+
+## Case studies and articles
+
+- [How we grew an Instagram account from 16K to 150K followers in six months](https://www.aagdm.com/blog/instagram-growth-16k-to-150k): case study with over 100 million views, and the system behind it.
+- [How much should a contractor spend on social media in NJ?](https://www.aagdm.com/blog/contractor-social-media-marketing-cost-nj): budget guide for New Jersey contractors.
+- [Why social media matters for service businesses](https://www.aagdm.com/blog/why-social-media-matters-for-service-businesses): how local service businesses win trust before the first call.
 
 ## Results
 
-- Generated over 100 million content views for clients
-- Grew a consumer brand from 16,000 to 150,000 Instagram followers in six months
-- Helped a lending client more than double annual leads (688 to 1,500) while revenue doubled year over year
+- Over 100 million content views generated
+- Grew a New York consumer brand from 16,000 to 150,000 Instagram followers in six months
+- Helped a New Jersey lending client more than double annual leads (688 to 1,500) while revenue doubled year over year
+- Filmed an annual surgeons' meeting two years in a row
 
 ## Who we serve
 
-Medical practices, real estate teams, law firms, home service companies, and local brands.
+Dental and medical practices, physical therapists, contractors and home service companies, restaurants, real estate teams, law firms, and local brands in Bergen, Passaic, Morris, and Essex counties, Rockland County NY, and New York City.
 
 ## How we work
 
-Clients work directly with the owner on every project. Flexible terms set with each client. Engagements begin with a free audit of the client's social media, content, and advertising.
-
-## Pricing
-
-- Every plan is scoped to the client's business; a custom quote is provided after a free audit
-- Ad spend is separate and billed by Google or Meta to the client's own account
-- Flexible terms set with each client; every engagement starts with a free audit and a custom quote
-
-## Key pages
-
-- [Digital marketing agency, North Jersey and NYC](https://www.aagdm.com/digital-marketing-agency-north-jersey)
-- [Social media management, North Jersey and NYC](https://www.aagdm.com/social-media-management-north-jersey)
-- [Video production, NJ](https://www.aagdm.com/video-production-nj)
-- [Google and Meta ads management, North Jersey and NYC](https://www.aagdm.com/google-meta-ads-north-jersey)
-- [Dental marketing, NJ](https://www.aagdm.com/dental-marketing-nj)
-- [Contractor marketing, NJ](https://www.aagdm.com/contractor-marketing-nj)
-- [Restaurant marketing, NJ](https://www.aagdm.com/restaurant-marketing-nj)
-- [Real estate photography and video, NJ](https://www.aagdm.com/real-estate-photography-video-nj)
+Each project gets the specialists it needs, with one point of contact from the first call to the monthly report. Every engagement starts with a free audit of the client's social media, content, and ads, followed by a custom quote. Ad spend is billed by Google or Meta directly to the client's account. Flexible terms set with each client.
 
 ## Contact
 
@@ -45,4 +47,6 @@ Clients work directly with the owner on every project. Flexible terms set with e
 - Phone: (201) 503-4737
 - Email: andre@aagdm.com
 - Instagram: https://www.instagram.com/aagdigitalmarketing/
+- LinkedIn: https://www.linkedin.com/company/aagdm
+- Google Business Profile: https://share.google/q7hcqwSGAnrBU2PRw
 - Location: Mahwah, New Jersey (service-area business)
