@@ -408,6 +408,14 @@ footer.site-foot{padding:56px 0 24px;border-top:1px solid #e1e6ef;background:#ff
 .site-foot .sf-base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:36px;padding-top:20px;border-top:1px solid #e1e6ef;font-size:.85rem;color:#737373}
 .site-foot .sf-base a{font-size:.85rem;color:#737373}
 @media(max-width:760px){.site-foot .sf-grid{grid-template-columns:1fr 1fr}.site-foot .sf-grid > div:first-child{grid-column:span 2}}
+
+.mobile-bar{display:none}
+@media(max-width:760px){
+  .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px}
+  .mobile-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;padding:12px;border-radius:10px;border:1.5px solid var(--line)}
+  .mobile-bar .mb-cta{background:var(--cobalt);color:#fff;border-color:var(--cobalt)}
+  body{padding-bottom:72px}
+}
 </style>
 </head>
 <body>
@@ -482,6 +490,65 @@ footer.site-foot{padding:56px 0 24px;border-top:1px solid #e1e6ef;background:#ff
   </div>
 </div>
 
+<section id="results">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Proof</span>
+      <h2>Results we can show you, post by post.</h2>
+      <p>Every number below comes from work we ran end-to-end: strategy, production, publishing, and paid.</p>
+    </div>
+    <div class="result-grid">
+      <div class="result reveal">
+        <span class="tag">Brand awareness · NYC consumer brand</span>
+        <h3>16K to 150K followers in six months</h3>
+        <p>Led content strategy and a production team through six months of daily short-form video, built to travel, not just to post. The account became the brand's biggest sales channel.</p>
+        <div class="result-nums">
+          <div><b>150K</b><span>followers in 6 months</span></div>
+          <div><b>100M+</b><span>total views</span></div>
+          <div><b>9×</b><span>audience growth</span></div>
+        </div>
+        <a class="result-link" href="/blog/instagram-growth-16k-to-150k">Read the full case study &rarr;</a>
+      </div>
+      <div class="result reveal">
+        <span class="tag">Lead generation · NJ financial services</span>
+        <h3>Leads more than doubled in one year</h3>
+        <p>Ran paid campaigns, email, and content end-to-end, with every dollar measured against closed revenue, not vanity metrics. The company's funded volume doubled the same year.</p>
+        <div class="result-nums">
+          <div><b>1,500</b><span>leads, up from 688</span></div>
+          <div><b>2×</b><span>revenue growth, YoY</span></div>
+          <div><b>+40%</b><span>organic CTR YoY</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Why AAG</span>
+      <h2>What sets AAG apart.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <span class="n">PRODUCTION-GRADE</span>
+        <h3>A film background, not a template library</h3>
+        <p>Media production degree and professional camera equipment. Your content gets shot and edited properly. The difference is visible in the first three seconds.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="n">CREATOR + BUYER</span>
+        <h3>Creative and media, under one roof</h3>
+        <p>The same person plans your content and manages your campaigns, so nothing is lost in a hand-off. What we shoot is designed for exactly where it will run.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="n">REVENUE-MINDED</span>
+        <h3>We've reported to owners, not just dashboards</h3>
+        <p>We built and ran a company's entire marketing department. We know views are the start of the funnel, not the finish line, and we report on what reaches your bottom line.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="services" id="services">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -492,8 +559,8 @@ footer.site-foot{padding:56px 0 24px;border-top:1px solid #e1e6ef;background:#ff
     <div class="card-grid">
       <div class="card reveal">
         <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
-        <h3>Content Creation &amp; Production</h3>
-        <p>Professional camera production with a filmmaker's eye. Not stock footage, not templates.</p>
+        <h3>Content built to get watched, delivered every week</h3>
+        <p>Short-form video shot on location with a filmmaker's eye, not a stock library or a template. The kind built to get finished, not scrolled past.</p>
         <ul>
           <li>Short-form video (Reels, TikTok, Shorts)</li>
           <li>On-location shoots</li>
@@ -503,8 +570,8 @@ footer.site-foot{padding:56px 0 24px;border-top:1px solid #e1e6ef;background:#ff
       </div>
       <div class="card reveal">
         <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
-        <h3>Social Media Management</h3>
-        <p>Strategy, publishing, and community management designed to grow an audience, not just fill a calendar.</p>
+        <h3>Steady growth, without it taking your time</h3>
+        <p>We plan, publish, caption, and manage your community so your following compounds month over month, without you touching a phone.</p>
         <ul>
           <li>Platform strategy &amp; content calendars</li>
           <li>Posting, captions &amp; engagement</li>
@@ -514,8 +581,8 @@ footer.site-foot{padding:56px 0 24px;border-top:1px solid #e1e6ef;background:#ff
       </div>
       <div class="card reveal">
         <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-        <h3>Paid Ads &amp; Lead Generation</h3>
-        <p>Meta and Google campaigns that put your strongest content in front of qualified buyers and convert attention into inquiries.</p>
+        <h3>Qualified leads within the first few weeks</h3>
+        <p>Meta and Google campaigns built behind your best-performing content, tracked back to booked calls, not just clicks.</p>
         <ul>
           <li>Meta &amp; Google Ads, managed daily</li>
           <li>Retargeting &amp; audience building</li>
@@ -564,38 +631,7 @@ footer.site-foot{padding:56px 0 24px;border-top:1px solid #e1e6ef;background:#ff
   </div>
 </section>
 
-<section id="results">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Proof</span>
-      <h2>Results we can show you, post by post.</h2>
-      <p>Every number below comes from work we ran end-to-end: strategy, production, publishing, and paid.</p>
-    </div>
-    <div class="result-grid">
-      <div class="result reveal">
-        <span class="tag">Brand awareness · NYC consumer brand</span>
-        <h3>16K to 150K followers in six months</h3>
-        <p>Led content strategy and a production team through six months of daily short-form video, built to travel, not just to post. The account became the brand's biggest sales channel.</p>
-        <div class="result-nums">
-          <div><b>150K</b><span>followers in 6 months</span></div>
-          <div><b>100M+</b><span>total views</span></div>
-          <div><b>9×</b><span>audience growth</span></div>
-        </div>
-        <a class="result-link" href="/blog/instagram-growth-16k-to-150k">Read the full case study &rarr;</a>
-      </div>
-      <div class="result reveal">
-        <span class="tag">Lead generation · NJ financial services</span>
-        <h3>Leads more than doubled in one year</h3>
-        <p>Ran paid campaigns, email, and content end-to-end, with every dollar measured against closed revenue, not vanity metrics. The company's funded volume doubled the same year.</p>
-        <div class="result-nums">
-          <div><b>1,500</b><span>leads, up from 688</span></div>
-          <div><b>2×</b><span>revenue growth, YoY</span></div>
-          <div><b>+40%</b><span>organic CTR YoY</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <section id="work" class="services">
   <div class="wrap">
@@ -643,31 +679,7 @@ footer.site-foot{padding:56px 0 24px;border-top:1px solid #e1e6ef;background:#ff
   </div>
 </section>
 
-<section class="why">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Why AAG</span>
-      <h2>What sets AAG apart.</h2>
-    </div>
-    <div class="why-grid">
-      <div class="why-item reveal">
-        <span class="n">PRODUCTION-GRADE</span>
-        <h3>A film background, not a template library</h3>
-        <p>Media production degree and professional camera equipment. Your content gets shot and edited properly. The difference is visible in the first three seconds.</p>
-      </div>
-      <div class="why-item reveal">
-        <span class="n">CREATOR + BUYER</span>
-        <h3>Creative and media, under one roof</h3>
-        <p>The same person plans your content and manages your campaigns, so nothing is lost in a hand-off. What we shoot is designed for exactly where it will run.</p>
-      </div>
-      <div class="why-item reveal">
-        <span class="n">REVENUE-MINDED</span>
-        <h3>We've reported to owners, not just dashboards</h3>
-        <p>We built and ran a company's entire marketing department. We know views are the start of the funnel, not the finish line, and we report on what reaches your bottom line.</p>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <section id="process">
   <div class="wrap">
@@ -822,5 +834,6 @@ if(new URLSearchParams(location.search).get('sent')==='1'){
 <script>(function(){function t(n,p){try{if(typeof gtag==='function')gtag('event',n,p||{});}catch(e){}}
 document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.addEventListener('click',function(){t('call_click',{page:location.pathname});});});
 document.querySelectorAll('form[action*="formsubmit"]').forEach(function(f){var ok=f.parentNode.querySelector('.form-success');f.addEventListener('submit',function(e){if(f._honey&&f._honey.value){e.preventDefault();return;}var lead={page:location.pathname,transport_type:'beacon'};if(!window.fetch||!window.FormData||!ok){t('generate_lead',lead);return;}e.preventDefault();t('generate_lead',lead);var b=f.querySelector('[type=submit]'),l=b.textContent;b.disabled=true;b.textContent='Sending...';var sl=setTimeout(function(){b.textContent='Still sending, one moment...';},6000);var c=window.AbortController?new AbortController():null;var lm=setTimeout(function(){if(c)c.abort();},45000);var d=new FormData(f);d.delete('_next');fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{Accept:'application/json'},body:d,signal:c?c.signal:undefined}).then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error('send failed');});}).then(function(){clearTimeout(sl);clearTimeout(lm);f.style.display='none';ok.style.display='block';}).catch(function(){clearTimeout(sl);clearTimeout(lm);b.disabled=false;b.textContent=l;f.submit();});});});})();</script>
+<div class="mobile-bar"><a href="tel:+12015034737" data-track="call"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call</a><a href="#contact" class="mb-cta">Get my free audit</a></div>
 </body>
 </html>
